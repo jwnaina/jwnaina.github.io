@@ -102,7 +102,7 @@ main,footer{position:relative;z-index:1}
     <nav aria-label="Sections">
       <a href="#about" data-pt="Sobre" data-es="Sobre mí">About</a>
       <a href="#projects" data-pt="Projetos" data-es="Proyectos">Projects</a>
-      <a href="#writeups" data-pt="Write-ups" data-es="Write-ups">Write-ups</a>
+      <!--- <a href="#writeups" data-pt="Write-ups" data-es="Write-ups">Write-ups</a> -->
       <a href="#certs" data-pt="Certificações" data-es="Certificaciones">Certifications</a>
       <a href="#contact" data-pt="Contato" data-es="Contacto">Contact</a>
     </nav>
@@ -136,8 +136,8 @@ main,footer{position:relative;z-index:1}
 
   <section id="about" class="about">
     <h2 data-pt="Sobre mim" data-es="Sobre mí">About me</h2>
-    <p data-pt="Profissional de TI com uma grande paixão por cibersegurança e muito confortável com computadores. Tenho experiência com configuração básica de redes e protocolos como DHCP, DNS e TCP/IP, sistemas de ticketing como Zendesk e Jira, Microsoft 365, SIEM, resposta a incidentes e estou atualmente construindo uma base sólida em segurança." data-es="Trabajo en ventas y me siento muy cómoda con las computadoras. He resuelto problemas de HTML y CSS en proyectos freelance informales y ahora estoy construyendo una base sólida en redes y seguridad.">IT Professional with a passion for cybersecurity and very comfortable with computers. I have experience with basic network configuration and protocols such as DHCP, DNS and TCP/IP, ticketing systems like Zendesk and Jira, Microsoft 365, SIEM, incident response and I’m now building a solid foundation in security.</p>
-    <p data-pt="Tenho também experiência prática com linguagens de programação como Python e Java. Atualmente estou construindo um laboratório de segurança em casa e documentando o que aprendo. Meu objetivo é trabalhar remotamente em suporte de TI e, posteriormente, como analista SOC júnior." data-es="Estoy armando un home lab de seguridad, estudiando redes con Cisco Networking Academy y documentando lo que aprendo. Mi objetivo es trabajar de forma remota en soporte de TI y, más adelante, como analista SOC junior.">I also have hands-on experience with programming languages such as Python and Java. Currently building a security home lab and documenting what I learn. My goal is to work remotely in IT support and later as a junior SOC analyst.</p>
+    <p data-pt="Apaixonada por cibersegurança e muito à vontade com computadores. Estou desenvolvendo habilidades práticas em redes (DHCP, DNS, TCP/IP), Windows e monitoramento com SIEM por meio de um home lab e da Cisco Networking Academy, e já resolvi problemas de HTML e CSS em projetos freelance informais." data-es="Apasionada por la ciberseguridad y muy cómoda con las computadoras. Estoy desarrollando habilidades prácticas en redes (DHCP, DNS, TCP/IP), Windows y monitoreo con SIEM mediante un home lab y Cisco Networking Academy, y he resuelto problemas de HTML y CSS en proyectos freelance informales.">Passionate about cybersecurity and very comfortable with computers. I’m building hands-on skills in networking (DHCP, DNS, TCP/IP), Windows and SIEM monitoring through a home lab and the Cisco Networking Academy, and I’ve fixed HTML and CSS issues on informal freelance projects.</p>
+   <p data-pt="Documento o que aprendo em um home lab de segurança. Meu objetivo é trabalhar remotamente em suporte de TI e, depois, como analista SOC júnior." data-es="Documento lo que aprendo en un home lab de seguridad. Mi objetivo es trabajar de forma remota en soporte de TI y, más adelante, como analista SOC junior.">I document what I learn in a security home lab. My goal is to work remotely in IT support and later as a junior SOC analyst.</p>
     <p data-pt="Inglês C2, espanhol C1 e português nativo." data-es="Inglés C2, español C1 y portugués nativo.">English C2, Spanish C1, and native Portuguese.</p>
   </section>
 
@@ -145,28 +145,16 @@ main,footer{position:relative;z-index:1}
     <h2 data-pt="Projetos" data-es="Proyectos">Projects</h2>
     <div class="list">
  
-      <a class="row" href="https://github.com/YOUR-USERNAME/home-lab">
+      <a class="row" href="https://github.com/jwnaina/home-lab">
         <h3 data-pt="Detectando Força Bruta e PowerShell Suspeito no Splunk" data-es="Detectando fuerza bruta y PowerShell sospechoso en Splunk">Detecting Brute Force and Suspicious PowerShell in Splunk</h3>
         <span class="meta" data-pt="Em andamento" data-es="En curso">In progress</span>
-        <p data-pt="Enviando logs do Windows e Sysmon do VM do Windows 11 para o Splunk. Escrevendo detecções SPL para logons falhos, novos serviços e PowerShell codificado, e depois construindo um painel e alertas." data-es="Envío de logs del Windows y Sysmon del VM de Windows 11 al Splunk. Escritura de detecciones SPL para logins fallidos, nuevos servicios y PowerShell codificado, y luego construcción de un panel y alertas.">Forward Windows Event Logs and Sysmon from the Windows 11 VM to Splunk. Write SPL detections for failed logons, new services, and encoded PowerShell, then build a dashboard and alerts.</p>
-        <span class="tags">SIEM, Wazuh, VirtualBox</span>
-      </a>
-      <a class="row" href="https://github.com/YOUR-USERNAME/project-two">
-        <h3 data-pt="Nome do seu segundo projeto" data-es="Nombre de tu segundo proyecto">Your second project name</h3>
-        <span class="meta" data-pt="Ano" data-es="Año">Year</span>
-        <p data-pt="Uma ou duas frases sobre o problema que você resolveu e o que aprendeu." data-es="Una o dos frases sobre el problema que resolviste y lo que aprendiste.">One or two sentences about the problem you solved and what you learned.</p>
-        <span class="tags">Python, Linux</span>
-      </a>
-      <a class="row" href="https://github.com/YOUR-USERNAME/project-three">
-        <h3 data-pt="Nome do seu terceiro projeto" data-es="Nombre de tu tercer proyecto">Your third project name</h3>
-        <span class="meta" data-pt="Ano" data-es="Año">Year</span>
-        <p data-pt="Descreva o resultado de forma simples e direta." data-es="Describe el resultado de forma simple y directa.">Describe the outcome plainly and directly.</p>
-        <span class="tags">HTML, CSS</span>
+        <p data-pt="Enviando logs do Windows e Sysmon da VM com Windows 11 para o Splunk. Escrevendo detecções SPL para logons falhos, novos serviços e PowerShell codificado, e depois construindo um painel e alertas." data-es="Envío de logs de Windows y Sysmon de la con de Windows 11 a Splunk. Escritura de detecciones SPL para logins fallidos, nuevos servicios y PowerShell codificado, y luego construcción de un panel y alertas.">Forwarding Windows Event Logs and Sysmon from the Windows 11 VM to Splunk. Writing SPL detections for failed logons, new services, and encoded PowerShell, then build a dashboard and alerts.</p>
+        <span class="tags">Splunk, Sysmon, Windows 11, VirtualBox</span>
       </a>
     </div>
   </section>
 
-  <section id="writeups">
+ <!--- <section id="writeups">
     <h2>Write-ups</h2>
     <div class="list">
       <a class="row" href="#">
@@ -180,29 +168,23 @@ main,footer{position:relative;z-index:1}
         <p data-pt="Pode ser um caso de suporte, uma investigação de logs ou uma configuração de rede." data-es="Puede ser un caso de soporte, una investigación de logs o una configuración de red.">It can be a support case, a log investigation or a network setup.</p>
       </a>
     </div>
-  </section>
+  </section> -->
 
   <section id="certs">
     <h2 data-pt="Certificações e cursos" data-es="Certificaciones y cursos">Certifications and courses</h2>
     <div class="list">
-      <!-- EDIT: only list what is real; add credential links when you have them -->
-      <a class="row" href="https://www.netacad.com/">
+      <a class="row" href="https://www.credly.com/badges/af321428-253f-4b46-b462-6af961cfc8ee/public_url">
         <h3>Cisco Networking Academy: Network Basics</h3>
-        <span class="meta" data-pt="Em andamento" data-es="En curso">In progress</span>
+        <span class="meta" data-pt="Completo" data-es="Completado">Completed</span>
         <p data-pt="Fundamentos de redes: modelos OSI e TCP/IP, endereçamento IP e configuração básica." data-es="Fundamentos de redes: modelos OSI y TCP/IP, direccionamiento IP y configuración básica.">Networking fundamentals: OSI and TCP/IP models, IP addressing and basic configuration.</p>
       </a>
-      <div class="row">
-        <h3 data-pt="Próxima certificação" data-es="Próxima certificación">Next certification</h3>
-        <span class="meta" data-pt="Planejada" data-es="Planificada">Planned</span>
-        <p data-pt="Adicione aqui as certificações que você pretende fazer." data-es="Añade aquí las certificaciones que planeas hacer.">Add the certifications you plan to take here.</p>
-      </div>
     </div>
   </section>
 
   <section id="contact">
     <h2 data-pt="Contato e links" data-es="Contacto y enlaces">Contact and links</h2>
     <div class="links">
-      <a href="mailto:jwnainavieira@gmail.com"><span data-pt="E-mail" data-es="Correo">Email</span>jwnainavieira<br>@gmail.com</a>
+      <a href="mailto:jwnainavieira@gmail.com"><span data-pt="E-mail" data-es="Correo">Email</span>jwnainavieira</a>
       <a href="https://www.linkedin.com/in/janavasconcelos"><span>LinkedIn</span>/in/janavasconcelos</a>
       <a href="https://github.com/jwnaina"><span>GitHub</span>@jwnaina</a>
       <a href="https://tryhackme.com/p/JWNAINA"><span>TryHackMe</span>@jwnaina</a>
